@@ -1,0 +1,18 @@
+{
+  "isrc_songs": 1802617,
+  "title_artist_songs": 5905467,
+  "title_artist_dropped_disagreeing": 85992,
+  "artists": 184107,
+  "recordings_with_tempo": 7563784,
+  "recordings_linked": 7545020,
+  "shards": 4096,
+  "built": "2026-12-02",
+  "row": "[bpm*10, second_peak_bpm*10 or 0, danceability*100 or -1]",
+  "artist_row": "[median_bpm*10, p25*10, p75*10, recordings]",
+  "key": "h = sha256(utf8(key)).hex; shard = h[0:3]; entry = h[3:15]; see SPEC.md",
+  "sources": [
+    "AcousticBrainz low-level rhythm features 2022-06-23 (CC0)",
+    "MusicBrainz database export (core data, CC0)"
+  ],
+  "license": "CC0 1.0"
+}
