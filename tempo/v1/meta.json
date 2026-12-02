@@ -1,0 +1,13 @@
+{
+  "songs": 1802617,
+  "recordings": 1697974,
+  "shards": 4096,
+  "format": "ISRC: [bpm*10, second_peak_bpm*10 or 0, danceability*100 or -1]",
+  "shard": "first 3 hex digits of SHA-256(uppercase ISRC)",
+  "built": "2026-12-01",
+  "sources": [
+    "AcousticBrainz low-level rhythm features 2022-06-23 (CC0)",
+    "MusicBrainz database export (core data, CC0)"
+  ],
+  "license": "CC0 1.0"
+}
