@@ -1,0 +1,19 @@
+{
+  "id": "2027-01",
+  "question": "What should we paint next?",
+  "closes": "2027-01-03",
+  "reveal": "2027-01-05",
+  "stage": "voting",
+  "options": [
+    {"id": "rooftopGarden", "title": "Rooftop Garden", "blurb": "String lights, tomato plants and the city at sunset.", "image": "2027-01/rooftopGarden.jpg"},
+    {"id": "cherryBlossom", "title": "Cherry Blossom Street", "blurb": "Petals and paper lanterns on a quiet street at dusk.", "image": "2027-01/cherryBlossom.jpg"},
+    {"id": "treehouse", "title": "Treehouse Hideout", "blurb": "Fairy lights, stacked books and a round window into the leaves.", "image": "2027-01/treehouse.jpg"}
+  ],
+  "ideas": [
+    {"id": "nightTrain", "title": "A night train sleeper car"},
+    {"id": "ramenShop", "title": "A ramen shop at midnight"},
+    {"id": "aquarium", "title": "An aquarium tunnel"},
+    {"id": "observatory", "title": "A rooftop observatory"}
+  ],
+  "winner": null
+}
