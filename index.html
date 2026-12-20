@@ -9,50 +9,91 @@
 <meta property="og:description" content="A little 3D room on your desk. Play music and it dances. Start a focus session and it studies with you.">
 <meta property="og:image" content="https://nodlightapp.github.io/img/duo-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="site.css">
+<meta name="theme-color" content="#0b0920">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<main class="home">
-<h1>Nodlight</h1>
-<p class="lede">A little 3D room on your desk. Play music and it dances. Start a focus session and it studies with you. Lean in and look around it. Made for iPhone Duo, and works on other iPhones with iOS 27.1 or later (head-tracked 3D where the front camera supports it).</p>
+<header class="top">
+<a class="mark" href="./"><span class="dot"></span>Nodlight</a>
+<nav><a href="support/">Support</a><a href="privacy/">Privacy</a></nav>
+</header>
 
+<main>
+<section class="hero">
+<div class="pitch">
+<p class="eyebrow">Made for iPhone Duo</p>
+<h1>A little 3D room <span>on your desk.</span></h1>
+<p class="lede">Play music and it dances. Start a focus session and it studies with you. Lean in and look around it.</p>
 <!-- AT RELEASE: delete the "Coming soon" line below and remove the word hidden from the App Store link. -->
-<p class="meta" id="soon">Coming soon to the App Store.</p>
-<p id="get" hidden><a class="store" href="https://apps.apple.com/app/id6840629870">Get Nodlight on the App Store</a> <span class="meta">Free, with in-app purchases.</span></p>
-
-<figure class="hero"><img src="img/duo-1.jpg" width="1280" height="900" alt="An iPhone Duo half-folded on a desk, with a small robot dancing in a rainy lofi room on its screen"></figure>
-
-<h2>See it move</h2>
-<div class="watch">
-<video controls muted playsinline preload="none" poster="img/preview-poster.jpg" width="590" height="1278"><source src="img/preview.mp4" type="video/mp4"></video>
-<p>Put on any song nearby and the robot hears the beat and picks a dance. Switch to Study for a quiet room, a study buddy and a focus timer. Recorded in the app, with no sound.</p>
+<p class="cta" id="soon"><span class="pill">Coming soon to the App Store</span></p>
+<p class="cta" id="get" hidden><a class="store" href="https://apps.apple.com/app/id6840629870">Get Nodlight on the App Store</a></p>
+<p class="fine">Free, with in-app purchases. Works on other iPhones with iOS 27.1 or later, with head-tracked 3D where the front camera supports it.</p>
 </div>
+<div class="phone"><video autoplay muted loop playsinline poster="img/loop-poster.jpg" width="480" height="1042" aria-label="Nodlight on an iPhone: a robot dancing on a laser stage, a robot cat at a winter market, a unicorn on a festive rooftop, and a study buddy at a desk"><source src="img/loop.mp4" type="video/mp4"></video></div>
+</section>
 
-<h2>On iPhone Duo</h2>
-<p>Half-fold it like a laptop. The room stands on the upper screen and its floor lies on the lower one, and it shifts as you move your head.</p>
-<div class="strip wide">
-<img src="img/duo-2.jpg" width="1280" height="900" loading="lazy" alt="The same room seen with your head to the left and to the right">
-<img src="img/duo-3.jpg" width="1280" height="900" loading="lazy" alt="The robot dancing on a laser stage">
-<img src="img/duo-4.jpg" width="1280" height="900" loading="lazy" alt="A study buddy writing at a desk in a warm room">
-<img src="img/duo-5.jpg" width="1280" height="900" loading="lazy" alt="A focus timer showing 24:52">
-<img src="img/duo-6.jpg" width="1280" height="900" loading="lazy" alt="A robot cat under the northern lights">
+<section class="duo">
+<figure class="wide"><img src="img/desk-hero.jpg" width="1600" height="1126" alt="An iPhone Duo half-folded on a wooden desk. A small robot dances in a rainy lofi bedroom that seems to stand up from the screen."></figure>
+<div class="copy">
+<h2>Half-fold it. <span>The room stands up.</span></h2>
+<p>On iPhone Duo the room rises on the upper screen and its floor lies on the lower one, like a tiny world sitting on your desk.</p>
 </div>
-
-<h2>On any iPhone</h2>
-<div class="strip tall">
-<img src="img/iphone-1.jpg" width="660" height="1434" loading="lazy" alt="A robot that dances to your music">
-<img src="img/iphone-2.jpg" width="660" height="1434" loading="lazy" alt="It hears the beat and picks a dance">
-<img src="img/iphone-3.jpg" width="660" height="1434" loading="lazy" alt="Study with a little company">
-<img src="img/iphone-4.jpg" width="660" height="1434" loading="lazy" alt="Set a timer and focus">
-<img src="img/iphone-5.jpg" width="660" height="1434" loading="lazy" alt="Robot pets dance too">
-<img src="img/iphone-6.jpg" width="660" height="1434" loading="lazy" alt="Find your favorite place">
+<div class="pair">
+<figure><img src="img/desk-headL.jpg" width="1000" height="703" loading="lazy" alt="The room seen from the left"><figcaption>Head to the left</figcaption></figure>
+<figure><img src="img/desk-headR.jpg" width="1000" height="703" loading="lazy" alt="The same room seen from the right"><figcaption>Head to the right</figcaption></figure>
 </div>
+<p class="aside">The front camera follows your head, so the room has real depth. No glasses.</p>
+</section>
 
-<h2>Free to keep, pay once for more</h2>
-<p>Dancing to your music, three characters, two worlds, a cozy study room and the focus timer are free forever. You can try Full free for 14 days whenever you like, from the store in the app. Nothing renews and nothing is charged. After that, Nodlight Full is a one-time $9.99, and scene packs are $2.99 each. There's no subscription.</p>
-<h2>Private by design</h2>
+<section class="features">
+<article>
+<div class="phone small"><img src="img/app-dance-big.jpg" width="600" height="1304" loading="lazy" alt="A teal robot dancing among lasers"></div>
+<h3>It dances to your music</h3>
+<p>Put on any song nearby. The robot hears the beat and picks from 18 dances, and the lights arrive on the drop.</p>
+</article>
+<article>
+<div class="phone small"><img src="img/app-study-ada-m.jpg" width="600" height="1304" loading="lazy" alt="A study buddy writing at a desk in a warm, sunlit room"></div>
+<h3>It studies with you</h3>
+<p>A quiet room, a little company and a focus timer for 15, 25 or 50 minutes, with calm lo-fi made on your iPhone.</p>
+</article>
+<article>
+<div class="phone small"><img src="img/app-pet-cat.jpg" width="600" height="1304" loading="lazy" alt="A robot cat dancing at a snowy winter market"></div>
+<h3>Robot pets dance too</h3>
+<p>Pick the robot or one of nine robot pets, choose its colour and size, and take it somewhere new.</p>
+</article>
+</section>
+
+<section class="places">
+<h2>Find your <span>favorite place</span></h2>
+<div class="row">
+<figure><img src="img/place-lofi.jpg" width="440" height="956" loading="lazy" alt="Lofi Room"><figcaption>Lofi Room</figcaption></figure>
+<figure><img src="img/place-diwali.jpg" width="440" height="956" loading="lazy" alt="Diwali Rooftop"><figcaption>Diwali Rooftop</figcaption></figure>
+<figure><img src="img/place-greenhouse.jpg" width="440" height="956" loading="lazy" alt="Greenhouse Study"><figcaption>Greenhouse Study</figcaption></figure>
+<figure><img src="img/place-library.jpg" width="440" height="956" loading="lazy" alt="Library"><figcaption>Library</figcaption></figure>
+<figure><img src="img/place-market.jpg" width="440" height="956" loading="lazy" alt="Winter Market"><figcaption>Winter Market</figcaption></figure>
+</div>
+<p class="fine center">Some places and characters shown are part of Nodlight Full.</p>
+</section>
+
+<section class="cards">
+<div class="card">
+<h2>Free to keep, <span>pay once for more</span></h2>
+<p>Dancing to your music, three characters, two worlds, a cozy study room and the focus timer are free forever.</p>
+<p>You can try Full free for 14 days whenever you like, from the store in the app. Nothing renews and nothing is charged. After that, Nodlight Full is a one-time $9.99, and scene packs are $2.99 each. There's no subscription.</p>
+</div>
+<div class="card">
+<h2>Private <span>by design</span></h2>
 <p>Your photos never leave your iPhone. Sound is analysed on your iPhone and never recorded.</p>
-<p><a href="support/">Support</a> · <a href="privacy/">Privacy</a> · <a href="tempo/v2/SPEC.md">Open tempo data (CC0)</a></p>
+<p><a href="privacy/">Read the privacy page</a></p>
+</div>
+</section>
 </main>
+
+<footer>
+<a href="support/">Support</a> · <a href="privacy/">Privacy</a> · <a href="tempo/v2/SPEC.md">Open tempo data (CC0)</a>
+</footer>
+<script>
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { var v = document.querySelector('.phone video'); v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+</script>
 </body>
 </html>
