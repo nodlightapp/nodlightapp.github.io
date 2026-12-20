@@ -12,3 +12,19 @@ h2 { font-size: 21px; margin: 40px 0 8px; color: var(--accent); }
 dt { font-weight: 650; margin-top: 18px; }
 dd { margin: 4px 0 0; color: var(--dim); }
 li { margin: 4px 0; color: var(--dim); }
+
+/* Home page: pictures, the preview video and the App Store link (added for the 1.0.1 launch). */
+main.home { max-width: 860px; }
+main.home > p, main.home > h1, main.home > h2 { max-width: 680px; }
+img, video { max-width: 100%; height: auto; display: block; }
+.hero { margin: 28px 0 0; }
+.hero img, .strip img, .watch video { border-radius: 14px; background: #10131c; }
+.store { display: inline-block; background: var(--accent); color: #04121a; font-weight: 650; text-decoration: none; padding: 11px 20px; border-radius: 999px; margin-right: 10px; }
+.store:hover, .store:focus-visible { background: #7ff1f9; }
+.watch { display: grid; grid-template-columns: minmax(0, 250px) 1fr; gap: 22px; align-items: center; }
+.watch p { color: var(--dim); margin: 0; }
+.strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 10px; margin-top: 14px; }
+.strip img { flex: none; scroll-snap-align: start; }
+.strip.wide img { width: min(78%, 520px); }
+.strip.tall img { width: min(46%, 220px); }
+@media (max-width: 560px) { .watch { grid-template-columns: 1fr; } .watch video { max-width: 250px; } }
